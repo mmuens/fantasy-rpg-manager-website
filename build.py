@@ -4,6 +4,8 @@ from pathlib import Path
 NAME = "Fantasy RPG Manager"
 REPO = "https://github.com/mmuens/fantasy-rpg-tiktok-manager-website"
 CONTACT = f'<a href="{REPO}/issues">the contact page on GitHub</a>'
+OWNER = "Marius Münster"
+EMAIL = '<a href="mailto:muenstermarius.gaming@outlook.com">muenstermarius.gaming@outlook.com</a>'
 UPDATED = "28 December 2026"
 LINKS = '<a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>'
 
@@ -66,6 +68,9 @@ page("privacy.html", f"Privacy Policy – {NAME}", f"How {NAME} handles data, in
 <p>Last updated: {UPDATED}</p>
 <p class="lead">{NAME} runs on your own computer and stores its data there. The project operates no server that collects your data.</p>
 
+<h2>Who is responsible</h2>
+<p>{OWNER}<br>Email: {EMAIL}</p>
+
 <h2>Data from TikTok</h2>
 <p>When you connect your TikTok account, the app receives and stores:</p>
 <ul>
@@ -99,7 +104,7 @@ page("privacy.html", f"Privacy Policy – {NAME}", f"How {NAME} handles data, in
 <p>This website uses no cookies, analytics or advertising. It is hosted on GitHub Pages. GitHub processes technical data such as your IP address to deliver it, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
 
 <h2>Your rights and contact</h2>
-<p>Depending on where you live, you may have the right to access, correct, delete or receive your data, to object to its use and to complain to a data protection authority. Since the app's data is on your computer, you can view and delete it yourself. For questions, use {CONTACT}. Messages there are public, so please do not include personal data.</p>
+<p>Depending on where you live, you may have the right to access, correct, delete or receive your data, to object to its use and to complain to a data protection authority. Since the app's data is on your computer, you can view and delete it yourself. For questions about your data, write to {EMAIL}.</p>
 
 <h2>Changes</h2>
 <p>If the app starts to handle data differently, this page will be updated first.</p>
