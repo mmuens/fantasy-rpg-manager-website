@@ -7,6 +7,7 @@ CONTACT = f'<a href="{REPO}/issues">the contact page on GitHub</a>'
 OWNER = "Marius Münster"
 EMAIL = '<a href="mailto:muenstermarius.gaming@outlook.com">muenstermarius.gaming@outlook.com</a>'
 UPDATED = "28 December 2026"
+PRIVACY_UPDATED = "29 December 2026"
 LINKS = '<a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>'
 
 
@@ -63,9 +64,9 @@ page("index.html", NAME, "A desktop tool for researching, producing and reviewin
 <p>Use {CONTACT}. Messages there are public, so please do not include personal data. Read how the app handles data in the <a href="privacy.html">Privacy Policy</a> and the rules for using it in the <a href="terms.html">Terms of Service</a>.</p>
 """)
 
-page("privacy.html", f"Privacy Policy – {NAME}", f"How {NAME} handles data, including data from TikTok.", f"""
+page("privacy.html", f"Privacy Policy – {NAME}", f"How {NAME} handles data, including data from TikTok and Instagram.", f"""
 <h1>Privacy Policy</h1>
-<p>Last updated: {UPDATED}</p>
+<p>Last updated: {PRIVACY_UPDATED}</p>
 <p class="lead">{NAME} runs on your own computer and stores its data there. The project operates no server that collects your data.</p>
 
 <h2>Who is responsible</h2>
@@ -82,13 +83,25 @@ page("privacy.html", f"Privacy Policy – {NAME}", f"How {NAME} handles data, in
 <p>Before a direct post, the app also receives your display name and the posting options TikTok allows for your account. It shows them to you and does not store them.</p>
 <p>This data is used only to send your videos to TikTok as drafts or posts, to show you which account is used and to show you the status. It is not sold, not used for advertising and not sent to the AI provider. The app never receives your TikTok password.</p>
 
+<h2>Data from Instagram</h2>
+<p>Connecting Instagram is optional and works through Facebook Login by Meta. When you connect your professional Instagram account, the app receives and stores:</p>
+<ul>
+<li>the identifier and username of your Instagram account and the name of the Facebook Page linked to it. If you share several Pages, this applies to each professional account linked to them, so that you can choose one</li>
+<li>access tokens, which are stored encrypted, the time they expire and the permissions you granted</li>
+<li>the identifier, status and link of each post, and the settings you chose for it</li>
+</ul>
+<p>If the result of a post is unclear, the app reads the latest posts of your account, including their captions, to avoid posting twice. It does not read your messages, followers or comments.</p>
+<p>This data is used only to publish your videos on Instagram, to show you which account is used and to show you the status. It is not sold, not used for advertising and not sent to the AI provider. The app never receives your Facebook or Instagram password.</p>
+
 <h2>Other data on your computer</h2>
 <p>The app stores your content ideas, sources, scripts, videos, uploaded media, settings, decisions and technical logs in a local database and folder.</p>
 
 <h2>Services the app contacts</h2>
 <ul>
 <li><strong>TikTok</strong> receives the videos you send as drafts or posts, the caption and settings of direct posts, and the requests needed to sign in and check the status.</li>
-<li><strong>Anthropic</strong> receives research texts, content ideas, scripts and preview images of videos in order to write and review content. This uses your own API key and is subject to Anthropic's terms. Your TikTok account data is not included.</li>
+<li><strong>Meta</strong> (Instagram and Facebook) receives the videos you publish on Instagram, their captions and settings, and the requests needed to sign in, check the connection and check the status. Meta processes this data under its <a href="https://www.facebook.com/privacy/policy/">Privacy Policy</a>.</li>
+<li><strong>Your own media storage</strong>, only if you set one up for Instagram, receives the video and cover for a short time. Meta downloads them through links that expire, and the app deletes the files afterwards.</li>
+<li><strong>Anthropic</strong> receives research texts, content ideas, scripts and preview images of videos in order to write and review content. This uses your own API key and is subject to Anthropic's terms. Your TikTok and Instagram account data is not included.</li>
 <li><strong>Research sources</strong>, such as HoYoLAB, wikis, news feeds and optionally Reddit, receive ordinary web requests, which include your IP address.</li>
 <li><strong>Hugging Face</strong> receives a download request if you choose to install the optional voice.</li>
 </ul>
@@ -96,8 +109,9 @@ page("privacy.html", f"Privacy Policy – {NAME}", f"How {NAME} handles data, in
 <h2>Storage and deletion</h2>
 <ul>
 <li>Disconnecting your TikTok account in the dashboard deletes the stored account identifier and tokens and asks TikTok to revoke the access. You can also remove access in your TikTok settings.</li>
+<li>Disconnecting your Instagram account in the dashboard deletes the stored account data and tokens and asks Meta to revoke the access. You can also remove the app in your Facebook settings.</li>
 <li>Technical logs are deleted after 30 days unless you change that period.</li>
-<li>All other data stays until you delete it. Deleting the app's data folder and database removes everything. Videos already sent to TikTok must be deleted there.</li>
+<li>All other data stays until you delete it. Deleting the app's data folder and database removes everything. Videos already sent to TikTok or Instagram must be deleted there.</li>
 </ul>
 
 <h2>This website</h2>
