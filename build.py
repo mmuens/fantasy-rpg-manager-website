@@ -2,7 +2,7 @@
 from pathlib import Path
 
 NAME = "Fantasy RPG Manager"
-REPO = "https://github.com/mmuens/fantasy-rpg-tiktok-manager-website"
+REPO = "https://github.com/mmuens/fantasy-rpg-manager-website"
 CONTACT = f'<a href="{REPO}/issues">the contact page on GitHub</a>'
 OWNER = "Marius Münster"
 EMAIL = '<a href="mailto:muenstermarius.gaming@outlook.com">muenstermarius.gaming@outlook.com</a>'
